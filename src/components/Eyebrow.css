@@ -1,0 +1,22 @@
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.eyebrow__bracket {
+  display: block;
+  width: 4.83px;
+  height: 16px;
+  flex-shrink: 0;
+}
+.eyebrow__bracket--right {
+  transform: rotate(180deg);
+}
+.eyebrow__text {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  line-height: 16px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-align: center;
+}

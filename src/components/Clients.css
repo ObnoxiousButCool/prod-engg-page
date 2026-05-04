@@ -1,0 +1,26 @@
+.clients {
+  width: 1440px;
+  background: var(--color-surface-grey);
+  padding: 23px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.clients__row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 71px;
+  font-family: var(--font-sans);
+  color: var(--color-grey-600);
+  font-size: 20px;
+  line-height: 28px;
+  white-space: nowrap;
+}
+.clients__trust {
+  font-weight: 400;
+}
+.clients__name {
+  font-weight: 500;
+  text-transform: uppercase;
+}

@@ -1,0 +1,113 @@
+.cta {
+  position: relative;
+  width: 1248px;
+  background: var(--color-ink-800);
+  padding: 91px 0 0 102px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  align-items: flex-start;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+.cta__vector {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1248px;
+  height: 112px;
+  display: block;
+  z-index: 0;
+}
+.cta__row {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+}
+.cta__copy {
+  flex: 1 0 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  align-items: flex-start;
+}
+.cta__eyebrow {
+  width: 100%;
+  height: 21px;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 20px;
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+}
+.cta__main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: flex-start;
+}
+.cta__head {
+  width: 100%;
+  padding: 6px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  color: var(--color-white);
+}
+.cta__title {
+  margin: 0;
+  width: 559px;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 41.521px;
+  color: var(--color-white);
+  font-variation-settings: 'GRAD' 0, 'wdth' 100;
+}
+.cta__title-em {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-style: italic;
+  color: var(--color-red);
+}
+.cta__sub {
+  margin: 0;
+  width: 626px;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 15.817px;
+  line-height: 26px;
+  color: var(--color-white);
+}
+.cta__btns {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.cta__quote {
+  margin: 0;
+  width: 100%;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-style: italic;
+  font-size: 15.817px;
+  line-height: 23.726px;
+  color: var(--color-white);
+}
+.cta__image {
+  width: 433px;
+  height: 378px;
+  flex-shrink: 0;
+}
+.cta__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}

@@ -1,0 +1,111 @@
+.familiar {
+  width: 1248px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  align-items: flex-start;
+}
+.familiar__head {
+  width: 459px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+.familiar__title {
+  margin: 0;
+  width: 100%;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 41px;
+  color: var(--color-red);
+  font-variation-settings: 'GRAD' 0, 'wdth' 100;
+}
+.familiar__row {
+  width: 100%;
+  height: 576px;
+  display: flex;
+  gap: 26px;
+  align-items: center;
+}
+.familiar__grid {
+  width: 820px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 24px;
+  color: var(--color-grey-600);
+}
+.familiar-card {
+  align-self: flex-start;
+  background: var(--color-surface-light);
+  border-left: 2px solid var(--color-red);
+  min-height: 234px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+.familiar-card__quote {
+  margin: 0;
+  width: 100%;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+  color: var(--color-grey-600);
+  font-variation-settings: 'GRAD' 0, 'wdth' 100;
+}
+.familiar-card__body {
+  margin: 0;
+  width: 100%;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--color-grey-600);
+}
+.card3 {
+  position: relative;
+  flex: 1 0 0;
+  height: 506px;
+  min-width: 0;
+  padding: 34px 32px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  overflow: hidden;
+}
+.card3__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  z-index: 0;
+}
+.card3__title {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  width: 100%;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 30px;
+  line-height: normal;
+  color: var(--color-white);
+  font-variation-settings: 'GRAD' 0, 'wdth' 100;
+}
+.card3__body {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  width: 100%;
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 18px;
+  color: var(--color-grey-200);
+  line-height: normal;
+}

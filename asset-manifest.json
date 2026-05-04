@@ -1,0 +1,100 @@
+{
+  "_comment": "Single source of truth for all extracted assets",
+  "assets": {
+    "logo": {
+      "figmaNodeId": "1:4",
+      "localPath": "src/assets/images/logo.png",
+      "usedOn": ["all pages - header"]
+    },
+    "logo-footer": {
+      "figmaNodeId": "6:725",
+      "localPath": "src/assets/images/logo-footer.png",
+      "usedOn": ["all pages - footer"]
+    },
+    "hero-product-engineering": {
+      "figmaNodeId": "I14:2610;6:906",
+      "localPath": "src/assets/images/hero-product-engineering.png",
+      "usedOn": ["product-engineering"]
+    },
+    "bracket-red": {
+      "figmaNodeId": "I14:2613;1:350",
+      "localPath": "src/assets/images/bracket-red.svg",
+      "usedOn": ["all eyebrows / labels"]
+    },
+    "card3-bg": {
+      "figmaNodeId": "14:2678",
+      "localPath": "src/assets/images/card3-bg.png",
+      "usedOn": ["product-engineering - sound familiar Card 3"]
+    },
+    "success-1": {
+      "figmaNodeId": "I14:2661;2:1403",
+      "localPath": "src/assets/images/success-1.png",
+      "usedOn": ["product-engineering - success stories card 1"]
+    },
+    "success-2": {
+      "figmaNodeId": "I14:2662;2:1403",
+      "localPath": "src/assets/images/success-2.png",
+      "usedOn": ["product-engineering - success stories card 2"]
+    },
+    "success-3": {
+      "figmaNodeId": "I14:2663;2:1403",
+      "localPath": "src/assets/images/success-3.png",
+      "usedOn": ["product-engineering - success stories card 3"]
+    },
+    "success-4": {
+      "figmaNodeId": "I14:2664;2:1403",
+      "localPath": "src/assets/images/success-4.png",
+      "usedOn": ["product-engineering - success stories card 4"]
+    },
+    "cta-image": {
+      "figmaNodeId": "I14:2679;6:838",
+      "localPath": "src/assets/images/cta-image.png",
+      "usedOn": ["product-engineering - cta section"]
+    },
+    "cta-vector": {
+      "figmaNodeId": "I14:2679;6:841",
+      "localPath": "src/assets/images/cta-vector.svg",
+      "usedOn": ["product-engineering - cta section decorative"]
+    },
+    "footer-backdrop": {
+      "figmaNodeId": "4:653",
+      "localPath": "src/assets/images/footer-backdrop.png",
+      "usedOn": ["all pages - footer backdrop"]
+    },
+    "icon-service-default": {
+      "figmaNodeId": "I14:2621;2:878",
+      "localPath": "src/assets/images/icon-service-default.svg",
+      "usedOn": ["product-engineering - service item default"]
+    },
+    "icon-service-active": {
+      "figmaNodeId": "I14:2623;2:914",
+      "localPath": "src/assets/images/icon-service-active.svg",
+      "usedOn": ["product-engineering - service item active"]
+    },
+    "icon-arrow-left": {
+      "figmaNodeId": "14:2654",
+      "localPath": "src/assets/images/icon-arrow-left.svg",
+      "usedOn": ["product-engineering - success stories nav"]
+    },
+    "icon-arrow-right": {
+      "figmaNodeId": "14:2657",
+      "localPath": "src/assets/images/icon-arrow-right.svg",
+      "usedOn": ["product-engineering - success stories nav"]
+    },
+    "icon-linkedin": {
+      "figmaNodeId": "6:730",
+      "localPath": "src/assets/images/icon-linkedin.png",
+      "usedOn": ["all pages - footer"]
+    },
+    "icon-x": {
+      "figmaNodeId": "6:731",
+      "localPath": "src/assets/images/icon-x.png",
+      "usedOn": ["all pages - footer"]
+    },
+    "icon-facebook": {
+      "figmaNodeId": "6:732",
+      "localPath": "src/assets/images/icon-facebook.png",
+      "usedOn": ["all pages - footer"]
+    }
+  }
+}
